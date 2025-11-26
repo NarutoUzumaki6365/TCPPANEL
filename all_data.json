@@ -1,0 +1,58 @@
+{
+    "friends": [
+        {
+            "uid": "1561796267",
+            "region": "IND",
+            "nickname": "S\u1d18\u026a\u1d05\u1d07\u028f$R\u026a\u1d04\u029c",
+            "level": 73,
+            "likes": 22891,
+            "added_at": "2025-11-24T19:22:55.122466"
+        },
+        {
+            "uid": "1205209325",
+            "region": "IND",
+            "nickname": "Z's\u3164DANG3R\u205f\ubaa8",
+            "level": 71,
+            "likes": 31882,
+            "added_at": "2025-11-25T09:00:58.875066"
+        },
+        {
+            "uid": "3856576876",
+            "region": "IND",
+            "nickname": "MurphyR1704C",
+            "level": 11,
+            "likes": 23,
+            "added_at": "2025-11-25T09:31:40.676145"
+        },
+        {
+            "uid": "7096367728",
+            "region": "IND",
+            "nickname": "\u2740\uffa0\uaadd\uab71\uaa9c\u026a\u0274\u1d05\uffa0\ubaa8",
+            "level": 59,
+            "likes": 26877,
+            "added_at": "2025-11-25T09:32:39.907099"
+        },
+        {
+            "uid": "8499013762",
+            "region": "IND",
+            "nickname": "1X_P\u00c3!\u00d1T",
+            "level": 60,
+            "likes": 26110,
+            "added_at": "2025-11-25T10:54:21.240018"
+        },
+        {
+            "uid": "7676223635",
+            "region": "IND",
+            "nickname": "kAALYT78600",
+            "level": 57,
+            "likes": 8824,
+            "added_at": "2025-11-25T10:54:34.609042"
+        }
+    ],
+    "removed": [],
+    "bot_stats": {
+        "start_time": "2025-11-24T19:17:02.218556",
+        "total_commands": 18,
+        "last_activity": "2025-11-25T10:54:23.528258"
+    }
+}
